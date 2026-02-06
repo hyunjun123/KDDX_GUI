@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\work\\KddxGui_231211\\KddxGui\\KddxGui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0709C45B-521D-4349-A36B-EA5B145FEED5}|KddxGui\\KddxGui.csproj|C:\\work\\KddxGui_231211\\KddxGui\\KddxGui\\kddxgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0709C45B-521D-4349-A36B-EA5B145FEED5}|KddxGui\\KddxGui.csproj|solutionrelative:kddxgui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0709C45B-521D-4349-A36B-EA5B145FEED5}|KddxGui\\KddxGui.csproj|c:\\work\\kddxgui_231211\\kddxgui\\kddxgui\\kddxgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0709C45B-521D-4349-A36B-EA5B145FEED5}|KddxGui\\KddxGui.csproj|solutionrelative:kddxgui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 474,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\work\\KddxGui_231211\\KddxGui\\KddxGui\\KddxGui\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KddxGui\\MainWindow.xaml",
+              "ToolTip": "C:\\work\\KddxGui_231211\\KddxGui\\KddxGui\\KddxGui\\MainWindow.xaml",
+              "RelativeToolTip": "KddxGui\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T01:46:31.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\work\\KddxGui_231211\\KddxGui\\KddxGui\\KddxGui\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KddxGui\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\work\\KddxGui_231211\\KddxGui\\KddxGui\\KddxGui\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KddxGui\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAEwFAAAAAAAAAAAcwLABAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T01:46:31.966Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
